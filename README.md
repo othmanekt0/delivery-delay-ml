@@ -2,6 +2,14 @@
 
 À la remise d’une commande au transporteur, un modèle Spark MLlib calcule son risque d’arriver après le jour annoncé. Ouvrir le tableau de suivi pour examiner les alertes ou explorer le taux de retard par région. Ce dossier constitue le dépôt local. Le rapport, la soutenance, le catalogue et les résultats accompagnent le code.
 
+## Documents pour la soutenance
+
+- [Guide de lancement depuis le Bureau et de démonstration devant le jury (PDF)](<documents/Guide de lancement et de démonstration.pdf>)
+- [Fiche de proposition (PDF)](<documents/Fiche de proposition.pdf>)
+- [Rapport technique (PDF)](<documents/Rapport technique.pdf>)
+- [Support de soutenance (PDF)](<documents/Soutenance.pdf>)
+- [Guide oral](<documents/Guide de soutenance.md>) et [fiches de contribution individuelle (PDF)](<documents/Fiches de contribution.pdf>)
+
 ## Démarrage sur Windows
 
 Ouvrir PowerShell dans le dossier qui contient compose.yaml. Docker Desktop doit exécuter les conteneurs Linux. La première construction télécharge les images et dépendances et peut prendre plusieurs minutes. La configuration utilise deux threads Spark sur une machine locale. Le jeu de données préparé est inclus.
