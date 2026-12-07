@@ -5,6 +5,7 @@
 ## Documents pour la soutenance
 
 - [Guide de lancement depuis le Bureau et de démonstration devant le jury (PDF)](<documents/Guide de lancement et de démonstration.pdf>)
+- [Guide de compréhension du projet pour le trinôme (PDF, 25 pages)](<documents/Comprendre le projet de livraison - Guide du trinôme.pdf>)
 - [Fiche de proposition (PDF)](<documents/Fiche de proposition.pdf>)
 - [Rapport technique (PDF)](<documents/Rapport technique.pdf>)
 - [Support de soutenance (PDF)](<documents/Soutenance.pdf>)
