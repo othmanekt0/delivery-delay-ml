@@ -8,3 +8,4 @@
 *.png binary
 *.crc binary
 
+resultats/modele-spark/** -text
