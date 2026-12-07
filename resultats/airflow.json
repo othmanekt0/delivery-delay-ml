@@ -1,0 +1,82 @@
+[
+  {
+    "dag_id": "livraisons_olist",
+    "run_id": "validation_initiale",
+    "task_id": "historical",
+    "state": "success",
+    "start_date": "2026-12-07 17:22:39.085374",
+    "end_date": "2026-12-07 17:23:42.957524"
+  },
+  {
+    "dag_id": "livraisons_olist",
+    "run_id": "validation_initiale",
+    "task_id": "train",
+    "state": "success",
+    "start_date": "2026-12-07 17:23:53.402850",
+    "end_date": "2026-12-07 17:24:14.995845"
+  },
+  {
+    "dag_id": "livraisons_olist",
+    "run_id": "validation_initiale",
+    "task_id": "publish",
+    "state": "success",
+    "start_date": "2026-12-07 17:24:23.589842",
+    "end_date": "2026-12-07 17:25:00.503638"
+  },
+  {
+    "dag_id": "livraisons_olist",
+    "run_id": "validation_initiale",
+    "task_id": "replay",
+    "state": "success",
+    "start_date": "2026-12-07 17:25:11.385720",
+    "end_date": "2026-12-07 17:25:23.986824"
+  },
+  {
+    "dag_id": "livraisons_olist",
+    "run_id": "validation_initiale",
+    "task_id": "stream",
+    "state": "success",
+    "start_date": "2026-12-07 17:25:34.106503",
+    "end_date": "2026-12-07 17:27:04.891701"
+  },
+  {
+    "dag_id": "livraisons_olist",
+    "run_id": "validation_flux_concurrent",
+    "task_id": "historical",
+    "state": "success",
+    "start_date": "2026-12-07 17:30:03.275158",
+    "end_date": "2026-12-07 17:31:13.191217"
+  },
+  {
+    "dag_id": "livraisons_olist",
+    "run_id": "validation_flux_concurrent",
+    "task_id": "train",
+    "state": "success",
+    "start_date": "2026-12-07 17:31:23.755900",
+    "end_date": "2026-12-07 17:31:42.392880"
+  },
+  {
+    "dag_id": "livraisons_olist",
+    "run_id": "validation_flux_concurrent",
+    "task_id": "publish",
+    "state": "success",
+    "start_date": "2026-12-07 17:31:53.699554",
+    "end_date": "2026-12-07 17:32:30.394995"
+  },
+  {
+    "dag_id": "livraisons_olist",
+    "run_id": "validation_flux_concurrent",
+    "task_id": "replay",
+    "state": "success",
+    "start_date": "2026-12-07 17:32:40.621388",
+    "end_date": "2026-12-07 17:32:44.379916"
+  },
+  {
+    "dag_id": "livraisons_olist",
+    "run_id": "validation_flux_concurrent",
+    "task_id": "stream",
+    "state": "success",
+    "start_date": "2026-12-07 17:32:54.200840",
+    "end_date": "2026-12-07 17:35:37.218101"
+  }
+]

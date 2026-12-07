@@ -1,0 +1,16 @@
+[
+  {
+    "events": 100000,
+    "unique": 98000,
+    "duplicates": 2000,
+    "seconds": 38.124,
+    "events_per_second": 2623
+  },
+  {
+    "events": 1000000,
+    "unique": 980000,
+    "duplicates": 20000,
+    "seconds": 24.878,
+    "events_per_second": 40197
+  }
+]

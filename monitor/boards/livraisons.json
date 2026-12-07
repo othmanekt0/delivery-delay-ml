@@ -1,0 +1,96 @@
+{
+  "title": "Santé du flux de livraison",
+  "uid": "olist-flux",
+  "schemaVersion": 38,
+  "refresh": "5s",
+  "time": {
+    "from": "now-30m",
+    "to": "now"
+  },
+  "panels": [
+    {
+      "id": 1,
+      "type": "timeseries",
+      "title": "Événements du dernier lot",
+      "gridPos": {
+        "x": 0,
+        "y": 0,
+        "w": 12,
+        "h": 8
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "olistprom"
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "expr": "olist_batch"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "type": "timeseries",
+      "title": "Rejets du dernier lot",
+      "gridPos": {
+        "x": 12,
+        "y": 0,
+        "w": 12,
+        "h": 8
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "olistprom"
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "expr": "olist_rejected"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "type": "timeseries",
+      "title": "Délai Kafka → Gold (s)",
+      "gridPos": {
+        "x": 0,
+        "y": 8,
+        "w": 12,
+        "h": 8
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "olistprom"
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "expr": "olist_latency"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "type": "timeseries",
+      "title": "Âge de la dernière publication (s)",
+      "gridPos": {
+        "x": 12,
+        "y": 8,
+        "w": 12,
+        "h": 8
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "olistprom"
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "expr": "time() - olist_updated"
+        }
+      ]
+    }
+  ]
+}

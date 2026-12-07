@@ -1,0 +1,10 @@
+* text=auto
+*.py text eol=lf
+*.properties text eol=lf
+*.csv text eol=lf
+*.parquet binary
+*.jar binary
+*.pdf binary
+*.png binary
+*.crc binary
+

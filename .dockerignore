@@ -1,0 +1,5 @@
+**
+!runtime/
+!runtime/jars/
+!runtime/jars/*.jar
+!Dockerfile

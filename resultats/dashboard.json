@@ -1,0 +1,319 @@
+{
+  "updated": 1796664931.4585717,
+  "regions": [
+    {
+      "region": "AC",
+      "orders": 74,
+      "completed": 71,
+      "late": 3.0
+    },
+    {
+      "region": "AL",
+      "orders": 374,
+      "completed": 343,
+      "late": 81.0
+    },
+    {
+      "region": "AM",
+      "orders": 128,
+      "completed": 120,
+      "late": 4.0
+    },
+    {
+      "region": "AP",
+      "orders": 60,
+      "completed": 58,
+      "late": 2.0
+    },
+    {
+      "region": "BA",
+      "orders": 2968,
+      "completed": 2737,
+      "late": 364.0
+    },
+    {
+      "region": "CE",
+      "orders": 1192,
+      "completed": 1099,
+      "late": 174.0
+    },
+    {
+      "region": "DF",
+      "orders": 1829,
+      "completed": 1736,
+      "late": 105.0
+    },
+    {
+      "region": "ES",
+      "orders": 1805,
+      "completed": 1712,
+      "late": 198.0
+    },
+    {
+      "region": "GO",
+      "orders": 1783,
+      "completed": 1682,
+      "late": 119.0
+    },
+    {
+      "region": "MA",
+      "orders": 675,
+      "completed": 619,
+      "late": 110.0
+    },
+    {
+      "region": "MG",
+      "orders": 10257,
+      "completed": 9812,
+      "late": 499.0
+    },
+    {
+      "region": "MS",
+      "orders": 630,
+      "completed": 600,
+      "late": 55.0
+    },
+    {
+      "region": "MT",
+      "orders": 821,
+      "completed": 768,
+      "late": 52.0
+    },
+    {
+      "region": "PA",
+      "orders": 873,
+      "completed": 815,
+      "late": 103.0
+    },
+    {
+      "region": "PB",
+      "orders": 455,
+      "completed": 419,
+      "late": 49.0
+    },
+    {
+      "region": "PE",
+      "orders": 1431,
+      "completed": 1346,
+      "late": 138.0
+    },
+    {
+      "region": "PI",
+      "orders": 440,
+      "completed": 400,
+      "late": 52.0
+    },
+    {
+      "region": "PR",
+      "orders": 4392,
+      "completed": 4199,
+      "late": 183.0
+    },
+    {
+      "region": "RJ",
+      "orders": 11386,
+      "completed": 10732,
+      "late": 1421.0
+    },
+    {
+      "region": "RN",
+      "orders": 437,
+      "completed": 410,
+      "late": 44.0
+    },
+    {
+      "region": "RO",
+      "orders": 228,
+      "completed": 215,
+      "late": 7.0
+    },
+    {
+      "region": "RR",
+      "orders": 41,
+      "completed": 35,
+      "late": 5.0
+    },
+    {
+      "region": "RS",
+      "orders": 4845,
+      "completed": 4618,
+      "late": 307.0
+    },
+    {
+      "region": "SC",
+      "orders": 3231,
+      "completed": 3088,
+      "late": 281.0
+    },
+    {
+      "region": "SE",
+      "orders": 298,
+      "completed": 280,
+      "late": 49.0
+    },
+    {
+      "region": "SP",
+      "orders": 35730,
+      "completed": 34142,
+      "late": 1415.0
+    },
+    {
+      "region": "TO",
+      "orders": 246,
+      "completed": 233,
+      "late": 24.0
+    }
+  ],
+  "alerts": [
+    {
+      "id": "2e7a8482f6fb09756ca50c10d7bfc047",
+      "region": "RR",
+      "risk": 0.9625518797643553
+    },
+    {
+      "id": "cb503219f1a73d8a4dfe8561be373c99",
+      "region": "RS",
+      "risk": 0.9306399109348223
+    },
+    {
+      "id": "812086848825c140a1472472a845a774",
+      "region": "SP",
+      "risk": 0.9279852711677808
+    },
+    {
+      "id": "38541d08d4eb7d571b5b80cb6ca9be03",
+      "region": "SP",
+      "risk": 0.8913825624214691
+    },
+    {
+      "id": "1b76802b72eb5517c97481ee2f7b7037",
+      "region": "RJ",
+      "risk": 0.8834023369567711
+    },
+    {
+      "id": "47b40429ed8cce3aee9199792275433f",
+      "region": "SP",
+      "risk": 0.8240523523835267
+    },
+    {
+      "id": "cda873529ca7ab71f677d5ec11a40304",
+      "region": "RJ",
+      "risk": 0.8211513265307017
+    },
+    {
+      "id": "dd0e00343af091774fc1399707418777",
+      "region": "RJ",
+      "risk": 0.8116497933876026
+    },
+    {
+      "id": "1def7af24cb7182497acfd953f6dd88b",
+      "region": "RJ",
+      "risk": 0.8002425635349124
+    },
+    {
+      "id": "19802314932831a78e4f0e3dead30f83",
+      "region": "CE",
+      "risk": 0.7224025544338912
+    },
+    {
+      "id": "97d2f8fe76f2f253b8291e17b5383884",
+      "region": "MT",
+      "risk": 0.708092053269877
+    },
+    {
+      "id": "5acf78c509b083a69d8dd05a63a17185",
+      "region": "CE",
+      "risk": 0.6986207103518279
+    },
+    {
+      "id": "bcd03a007dcad04bc88701f563b985b7",
+      "region": "SP",
+      "risk": 0.5796171226673636
+    },
+    {
+      "id": "f73de6a34a3027ae82efac7a6bb5318d",
+      "region": "BA",
+      "risk": 0.5465213174152013
+    },
+    {
+      "id": "4c70befde2c6046dcf77a680ae1f356f",
+      "region": "RJ",
+      "risk": 0.5308120454934302
+    },
+    {
+      "id": "024ab991361d48e491b7dad2f172b43f",
+      "region": "PI",
+      "risk": 0.5088365646950981
+    },
+    {
+      "id": "a68ce1686d536ca72bd2dadc4b8671e5",
+      "region": "RS",
+      "risk": 0.5072837051283041
+    },
+    {
+      "id": "297358750c4d97989ee76a22ce38764f",
+      "region": "RJ",
+      "risk": 0.5005127938837923
+    },
+    {
+      "id": "e677b67c28dfc75969bbf0ff515c0983",
+      "region": "PI",
+      "risk": 0.4220628483490818
+    },
+    {
+      "id": "0538bda829ac14e64a201dc84fb1ba3b",
+      "region": "PI",
+      "risk": 0.41144675685656495
+    },
+    {
+      "id": "0a7beb2015960a4d8c4ec8bbde5a1f5f",
+      "region": "DF",
+      "risk": 0.3863458482474933
+    },
+    {
+      "id": "28bc8f33c194dd4f636717ef490d0921",
+      "region": "SP",
+      "risk": 0.3581805872155056
+    },
+    {
+      "id": "3385c99ff53af3e0f1115d79f6165d6f",
+      "region": "SP",
+      "risk": 0.35203827667813714
+    },
+    {
+      "id": "8e1d33832d930d453a3a329a0fa4c604",
+      "region": "BA",
+      "risk": 0.34422809498648343
+    },
+    {
+      "id": "b6acc7697ffc9caac96d5d86d80ea71d",
+      "region": "RJ",
+      "risk": 0.34385355527146644
+    },
+    {
+      "id": "10aa3224bbb698312ca210f229f91b5e",
+      "region": "RJ",
+      "risk": 0.3086511141045748
+    },
+    {
+      "id": "1449769412dea5d16183085a97ba3bca",
+      "region": "RJ",
+      "risk": 0.3070496962366086
+    },
+    {
+      "id": "7ef259be178f9f06c72a57add85b71cd",
+      "region": "MA",
+      "risk": 0.2970312329246133
+    },
+    {
+      "id": "2e22dc2fce65e5b9d73a11d717f41724",
+      "region": "MA",
+      "risk": 0.29538456179022343
+    },
+    {
+      "id": "15c73309f9a91be9baa4d58d1e02cbab",
+      "region": "RJ",
+      "risk": 0.29046971653824327
+    }
+  ]
+}
